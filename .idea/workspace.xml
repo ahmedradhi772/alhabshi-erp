@@ -5,9 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="383d564b-89be-42a1-8909-961ec2fb40f8" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/projects/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projects/templates/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projects/templates/project/create.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/projects/templates/project/list.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/projects/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/projects/admin.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/urls.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/projects/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/projects/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/projects/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/projects/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/projects/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/projects/views.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,6 +27,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Python Script" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -41,6 +48,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
@@ -111,7 +119,8 @@
       <workItem from="1774688367198" duration="1032000" />
       <workItem from="1774695652155" duration="9503000" />
       <workItem from="1774802231082" duration="2043000" />
-      <workItem from="1774885173631" duration="7237000" />
+      <workItem from="1774885173631" duration="7560000" />
+      <workItem from="1774977138354" duration="8024000" />
     </task>
     <servers />
   </component>
